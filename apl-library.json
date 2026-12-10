@@ -3,7 +3,7 @@
  "package": "ensure",
  "version": "1.0.0",
  "title": "مكتبة ensure للغة APL",
- "description": "مكتبة ensure للغة APL. كلمات عربية للغة APL تلف حزمة ensure.",
+ "description": "تأكيدات اختبار قابلة للقراءة بأسماء عربية: بدائل الفشل واستدعاء الدوال.",
  "entry": "ensure_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
